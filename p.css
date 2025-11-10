@@ -1,0 +1,144 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+.body, html{
+    width: 100vw;
+    height: 100vh;
+    background-color: #FFF2F2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.k96{
+    box-shadow: .1rem .1rem .2rem .1rem rgb(122, 121, 121);
+    width: 60vw;
+    height: 55vh;
+    max-height: 90vw;
+    /* border: .1rem solid black; */
+    border-radius: 1rem;
+    background-color: #D6F4ED;
+
+}
+.k95{
+    height: 30%;
+}
+
+.k92{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+@media(max-width=850px){
+    .k92{
+        display: flex;
+        flex-wrap: wrap;
+    }
+}
+.k93{
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #5409DA;
+}
+.k94{
+    font-size: 2rem;
+    color: #EB6440;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.k90{
+    display: flex;
+    justify-content: center;
+    width: 35%;
+    height: 100%;
+}
+.k90 img{
+    width: 100%;
+    height:65%;
+    max-width: 60%;
+}
+.k91{
+    padding-left: 2rem;
+    width: 65%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+ 
+.k85{
+    width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: end;
+    padding-right: 20%;
+    align-items:center;
+}
+.k86{
+    width: 100%;
+    height: 13%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.k87{
+    width: 100%;
+    height: 13%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.k88{
+    width: 100%;
+    height: 13%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.k89{
+    width: 100%;
+    height: 13%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+input{
+    padding-left: 5%;
+    text-align: start;
+    width: 60%;
+    height: 90%;
+    border-radius: .2rem;
+    border-style: none;
+    box-shadow: .1rem .1rem .1rem rgb(203, 172, 172);
+}
+.k85 a{
+    border-radius: 1rem;
+    border-style: none;
+    width: 30%;
+    height: 100%;
+    color: cornsilk;
+    font-weight: 600;
+    font-size: large;
+    background-color: rgb(36, 163, 36);
+}
+button{
+    border-radius: 1rem;
+    border-style: none;
+    width: 100%;
+    height: 100%;
+    color: cornsilk;
+    font-weight: 600;
+    font-size: large;
+    background-color: rgb(36, 163, 36);
+}
